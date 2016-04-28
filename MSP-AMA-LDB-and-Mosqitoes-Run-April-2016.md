@@ -1,4 +1,4 @@
-MOVING FILES around from Kure to different places.
+#MOVING FILES around from Kure to different places.
 
 SujatasMacbookPro:~ sujata$ ssh balasubr@kure.unc.edu
 [balasubr@kure-login1 ~]$ cd /proj/julianog/HTSF/160415_UNC21_0307_000000000-ANLD5
@@ -30,11 +30,11 @@ sftp> bye
 (in the background, make folders in linjtlab and 152.2 for these runs)
 
 
-THINGS BEFORE STARTING SEEKDEEP EXTRACTOR
+##THINGS BEFORE STARTING SEEKDEEP EXTRACTOR
 First put pfama1.id file into the seekdeep data folder using sftp
 unzip any gz files by using gunzip command
 
-EXTRACTOR
+#EXTRACTOR
 sujata@juliano:~/sequence_reads/MSPAMA19Apr2016/MSPAMAApril2016SeekDeepWork/MSPAMA19April2016DataExtraction$ 
 SeekDeep extractor -fastq /home/sujata/sequence_reads/MSPAMA19Apr2016/MSPAMA19APril2016Data/AMA_1_ATCAC_L001_R1_001.fastq -id pfama1.id -multiplex -checkComplement -qualWindow 50,5,18 -minLen 100 -maxLen 400 -qualWindowTrim -variableStart 50
 SeekDeep extractor -fastq /home/sujata/sequence_reads/MSPAMA19Apr2016/MSPAMA19APril2016Data/AMA_1_ATCAC_L001_R2_001.fastq -id pfama1.id -multiplex -checkComplement -qualWindow 50,5,18 -minLen 100 -maxLen 400 -qualWindowTrim -variableStart 50
@@ -48,14 +48,15 @@ $ cat AMA_2_CGATG_L001_R1_001.fastq AMA_2_CGATG_L001_R2 >AMA2_001.fastq
 You have to be in the extraction directory so it can put the extracted files in there. The .id files need to be in here (unless you are providing 
 their location in the command. The location of the data file needs to be provided for the -fastq flag
 
-SO THE FINAL EXTRACTION COMMAND IS
+##SO THE FINAL EXTRACTION COMMAND IS
+
 sujata@juliano:~/sequence_reads/MSPAMA19Apr2016/MSPAMAApril2016SeekDeepWork/MSPAMA19April2016DataExtraction$
 Seek Deep extractor -fastq /home/sujata/sequence_reads/MSPAMA19Apr2016/MSPAMA19APril2016Data/ConcatanatedFiles/AMA1_001.fastq -id pfama1.id -multiplex -checkComplement -qualWindow 50,5,18 -minLen 100 -maxLen 400 -qualWindowTrim -variableStart 50
 SeekDeep extractor -fastq /home/sujata/sequence_reads/MSPAMA19Apr2016/MSPAMA19APril2016Data/ConcatanatedFiles/AMA2_001.fastq -id pfama1.id -multiplex -checkComplement -qualWindow 50,5,18 -minLen 100 -maxLen 400 -qualWindowTrim -variableStart 50
 SeekDeep extractor -fastq /home/sujata/sequence_reads/MSPAMA19Apr2016/MSPAMA19APril2016Data/ConcatanatedFiles/AMA3_001.fastq -id pfama1.id -multiplex -checkComplement -qualWindow 50,5,18 -minLen 100 -maxLen 400 -qualWindowTrim -variableStart 50
 SeekDeep extractor -fastq /home/sujata/sequence_reads/MSPAMA19Apr2016/MSPAMA19APril2016Data/ConcatanatedFiles/AMA4_001.fastq -id pfama1.id -multiplex -checkComplement -qualWindow 50,5,18 -minLen 100 -maxLen 400 -qualWindowTrim -variableStart 50
 
-FOR THE MSP1 INDICES
+##FOR THE MSP1 INDICES
 SeekDeep extractor -fastq /home/sujata/sequence_reads/MSPAMA19Apr2016/MSPAMA19APril2016Data/ConcatanatedFiles/MSP1_001.fastq -id pvmsp1.id -multiplex -checkComplement -qualWindow 50,5,18 -minLen 100 -maxLen 400 -qualWindowTrim -variableStart 50
 SeekDeep extractor -fastq /home/sujata/sequence_reads/MSPAMA19Apr2016/MSPAMA19APril2016Data/ConcatanatedFiles/MSP2_001.fastq -id pvmsp1.id -multiplex -checkComplement -qualWindow 50,5,18 -minLen 100 -maxLen 400 -qualWindowTrim -variableStart 50
 SeekDeep extractor -fastq /home/sujata/sequence_reads/MSPAMA19Apr2016/MSPAMA19APril2016Data/ConcatanatedFiles/MSP3_001.fastq -id pvmsp1.id -multiplex -checkComplement -qualWindow 50,5,18 -minLen 100 -maxLen 400 -qualWindowTrim -variableStart 50
@@ -63,7 +64,7 @@ Check Extraction Stats and Extraction Profile by more command
 
 Do this extraction for each fastq file in the Data directory
 
-QLUSTER
+#QLUSTER
 First upload the the qluster txt files AMAApr2016Qluster.txt into dir AMAApril2016 and MSPApr2016Qluster.txt into dir MSPApril2016 to the directory above extraction directory. 
 Second put the illumina_lkmer2 file into the extraction directory alongside the extractor files with the .id file
 SECOND MAKE DIRECTORIES TO PUT QLUSTER FILES 
@@ -91,14 +92,12 @@ Hybrid Final Command for AMA1
 
 SeekDeep batch -run qluster -ending fastq -fastq THIS -markChimeras -par ~/sequence_reads/MSPAMA19Apr2016/MSPAMAApril2016SeekDeepWork/MSPAMA19April2016DataExtraction/illumina_lkmer2 -noHomopolymerWeighting -alnInfoDir alnCache -additionalOut ~/sequence_reads/MSPAMA19Apr2016/MSPAMAApril2016SeekDeepWork/AMAApril2016/filesForProcessClusters_2016-04-25_09.37/locationByIndex/1.tab.txt 
 
-
-### Change tab numbers for each index
+Change tab numbers for each index
 
 Hybrid Final Command for MSP1
 SeekDeep batch -run qluster -ending fastq -fastq THIS -markChimeras -par ~/sequence_reads/MSPAMA19Apr2016/MSPAMAApril2016SeekDeepWork/MSPAMA19April2016DataExtraction/illumina_lkmer2 -noHomopolymerWeighting -alnInfoDir alnCache -additionalOut ~/sequence_reads/MSPAMA19Apr2016/MSPAMAApril2016SeekDeepWork/MSPApril2016/filesForProcessClusters_2016-04-20_09.06/locationByIndex/1.tab.txt 
 
-
-### Change tab numbers for each index
+Change tab numbers for each index
 
 
 4.28.2016
