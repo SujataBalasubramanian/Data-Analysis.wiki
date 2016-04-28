@@ -1,4 +1,4 @@
-#MOVING FILES around from Kure to different places.
+##MOVING FILES around from Kure to different places.
 
 SujatasMacbookPro:~ sujata$ ssh balasubr@kure.unc.edu
 [balasubr@kure-login1 ~]$ cd /proj/julianog/HTSF/160415_UNC21_0307_000000000-ANLD5
@@ -64,7 +64,7 @@ Check Extraction Stats and Extraction Profile by more command
 
 Do this extraction for each fastq file in the Data directory
 
-#QLUSTER
+##QLUSTER
 First upload the the qluster txt files AMAApr2016Qluster.txt into dir AMAApril2016 and MSPApr2016Qluster.txt into dir MSPApril2016 to the directory above extraction directory. 
 Second put the illumina_lkmer2 file into the extraction directory alongside the extractor files with the .id file
 SECOND MAKE DIRECTORIES TO PUT QLUSTER FILES 
