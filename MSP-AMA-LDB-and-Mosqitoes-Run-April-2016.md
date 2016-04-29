@@ -39,6 +39,7 @@ unzip any gz files by using gunzip command
 
 ##EXTRACTOR
 sujata@juliano:~/sequence_reads/MSPAMA19Apr2016/MSPAMAApril2016SeekDeepWork/MSPAMA19April2016DataExtraction$ 
+
     SeekDeep extractor -fastq /home/sujata/sequence_reads/MSPAMA19Apr2016/MSPAMA19APril2016Data/AMA_1_ATCAC_L001_R1_001.fastq -id pfama1.id -multiplex -checkComplement -qualWindow 50,5,18 -minLen 100 -maxLen 400 -qualWindowTrim -variableStart 50
     SeekDeep extractor -fastq /home/sujata/sequence_reads/MSPAMA19Apr2016/MSPAMA19APril2016Data/AMA_1_ATCAC_L001_R2_001.fastq -id pfama1.id -multiplex -checkComplement -qualWindow 50,5,18 -minLen 100 -maxLen 400 -qualWindowTrim -variableStart 50
 
