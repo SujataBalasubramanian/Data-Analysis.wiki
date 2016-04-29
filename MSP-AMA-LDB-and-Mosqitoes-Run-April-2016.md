@@ -49,14 +49,14 @@ new folder under MSPAMA19April2016Data called ConcatanatedFiles
 $ cat AMA_2_CGATG_L001_R1_001.fastq AMA_2_CGATG_L001_R2 >AMA2_001.fastq
 
 You have to be in the extraction directory so it can put the extracted files in there. The .id files need to be in here (unless you are providing their location in the command). The location of the data file needs to be provided for the -fastq flag
-SO THE FINAL EXTRACTION COMMAND IS
+SO THE FINAL EXTRACTION COMMAND FOR THE AMA1 INDICES IS
 sujata@juliano:~/sequence_reads/MSPAMA19Apr2016/MSPAMAApril2016SeekDeepWork/MSPAMA19April2016DataExtraction$
 Seek Deep extractor -fastq /home/sujata/sequence_reads/MSPAMA19Apr2016/MSPAMA19APril2016Data/ConcatanatedFiles/AMA1_001.fastq -id pfama1.id -multiplex -checkComplement -qualWindow 50,5,18 -minLen 100 -maxLen 400 -qualWindowTrim -variableStart 50
 SeekDeep extractor -fastq /home/sujata/sequence_reads/MSPAMA19Apr2016/MSPAMA19APril2016Data/ConcatanatedFiles/AMA2_001.fastq -id pfama1.id -multiplex -checkComplement -qualWindow 50,5,18 -minLen 100 -maxLen 400 -qualWindowTrim -variableStart 50
 SeekDeep extractor -fastq /home/sujata/sequence_reads/MSPAMA19Apr2016/MSPAMA19APril2016Data/ConcatanatedFiles/AMA3_001.fastq -id pfama1.id -multiplex -checkComplement -qualWindow 50,5,18 -minLen 100 -maxLen 400 -qualWindowTrim -variableStart 50
 SeekDeep extractor -fastq /home/sujata/sequence_reads/MSPAMA19Apr2016/MSPAMA19APril2016Data/ConcatanatedFiles/AMA4_001.fastq -id pfama1.id -multiplex -checkComplement -qualWindow 50,5,18 -minLen 100 -maxLen 400 -qualWindowTrim -variableStart 50
 
-##FOR THE MSP1 INDICES
+FOR THE MSP1 INDICES
 SeekDeep extractor -fastq /home/sujata/sequence_reads/MSPAMA19Apr2016/MSPAMA19APril2016Data/ConcatanatedFiles/MSP1_001.fastq -id pvmsp1.id -multiplex -checkComplement -qualWindow 50,5,18 -minLen 100 -maxLen 400 -qualWindowTrim -variableStart 50
 SeekDeep extractor -fastq /home/sujata/sequence_reads/MSPAMA19Apr2016/MSPAMA19APril2016Data/ConcatanatedFiles/MSP2_001.fastq -id pvmsp1.id -multiplex -checkComplement -qualWindow 50,5,18 -minLen 100 -maxLen 400 -qualWindowTrim -variableStart 50
 SeekDeep extractor -fastq /home/sujata/sequence_reads/MSPAMA19Apr2016/MSPAMA19APril2016Data/ConcatanatedFiles/MSP3_001.fastq -id pvmsp1.id -multiplex -checkComplement -qualWindow 50,5,18 -minLen 100 -maxLen 400 -qualWindowTrim -variableStart 50
