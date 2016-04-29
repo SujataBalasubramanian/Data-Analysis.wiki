@@ -74,10 +74,9 @@ SECOND MAKE DIRECTORIES TO PUT QLUSTER FILES
 Run this command int he directory above the Extraction directory. 
 Make directories AMAApril2016 and MSPApril2016 "Files for process clusters"
 
-sujata@juliano:~/sequence_reads/MSPAMA19Apr2016/MSPAMAApril2016SeekDeepWork/AMAApril2016$
+    sujata@juliano:~/sequence_reads/MSPAMA19Apr2016/MSPAMAApril2016SeekDeepWork/AMAApril2016$
 SeekDeep makeSampleDirectories -file AMAApr2016Qluster.txt -dout filesForProcessClusters_TODAY
-
-sujata@juliano:~/sequence_reads/MSPAMA19Apr2016/MSPAMAApril2016SeekDeepWork/MSPApril2016$
+    sujata@juliano:~/sequence_reads/MSPAMA19Apr2016/MSPAMAApril2016SeekDeepWork/MSPApril2016$
 SeekDeep makeSampleDirectories -file MSPApr2016Qluster.txt -dout filesForProcessClusters_TODAY
 
 
@@ -87,15 +86,16 @@ SeekDeep qluster -fastq example.fastq -par path/to/SeekDeepCode/SeekDeepParamete
 SeekDeep makeSampleDirectories -file MSP1.txt -dout filesForProcessClusters_TODAY
 Steph's command is
 sequenceTools batch -run qluster -endingfastq -fastqTHIS -markChimeras -par/home/param_files_illumina_lkmer1 -noHomopolymerWeighting -additionalOut ../finalclustering/locationByIndex/1.tab.txt -alninfodr
-
 Run on Screens 
 Hybrid Final Command for AMA1
-SeekDeep batch -run qluster -ending fastq -fastq THIS -markChimeras -par ~/sequence_reads/MSPAMA19Apr2016/MSPAMAApril2016SeekDeepWork/MSPAMA19April2016DataExtraction/illumina_lkmer2 -noHomopolymerWeighting -alnInfoDir alnCache -additionalOut ~/sequence_reads/MSPAMA19Apr2016/MSPAMAApril2016SeekDeepWork/AMAApril2016/filesForProcessClusters_2016-04-25_09.37/locationByIndex/1.tab.txt 
+
+    SeekDeep batch -run qluster -ending fastq -fastq THIS -markChimeras -par ~/sequence_reads/MSPAMA19Apr2016/MSPAMAApril2016SeekDeepWork/MSPAMA19April2016DataExtraction/illumina_lkmer2 -noHomopolymerWeighting -alnInfoDir alnCache -additionalOut ~/sequence_reads/MSPAMA19Apr2016/MSPAMAApril2016SeekDeepWork/AMAApril2016/filesForProcessClusters_2016-04-25_09.37/locationByIndex/1.tab.txt 
 
 Change tab numbers for each index
 
 Hybrid Final Command for MSP1
-SeekDeep batch -run qluster -ending fastq -fastq THIS -markChimeras -par ~/sequence_reads/MSPAMA19Apr2016/MSPAMAApril2016SeekDeepWork/MSPAMA19April2016DataExtraction/illumina_lkmer2 -noHomopolymerWeighting -alnInfoDir alnCache -additionalOut ~/sequence_reads/MSPAMA19Apr2016/MSPAMAApril2016SeekDeepWork/MSPApril2016/filesForProcessClusters_2016-04-20_09.06/locationByIndex/1.tab.txt 
+
+    SeekDeep batch -run qluster -ending fastq -fastq THIS -markChimeras -par ~/sequence_reads/MSPAMA19Apr2016/MSPAMAApril2016SeekDeepWork/MSPAMA19April2016DataExtraction/illumina_lkmer2 -noHomopolymerWeighting -alnInfoDir alnCache -additionalOut ~/sequence_reads/MSPAMA19Apr2016/MSPAMAApril2016SeekDeepWork/MSPApril2016/filesForProcessClusters_2016-04-20_09.06/locationByIndex/1.tab.txt 
 
 Change tab numbers for each index
 
