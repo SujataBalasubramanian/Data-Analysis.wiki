@@ -104,3 +104,7 @@ Jessica wants to get all the LDB files together, then run clustering and then us
 Charlotte ran some samples of AMA and Jessica wants to include that. 
 Also include 1737 for MSP1
 
+5.8.2016
+There are multiple calls on one PopUID. Some are shorter than 100bp. Christian had his length parameters set at 50-400 I will therefore reextract and start over.
+
+
